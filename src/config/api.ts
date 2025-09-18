@@ -6,7 +6,7 @@
 export const API_CONFIG = {
   // Base URL for the API
   BASE_URL: __DEV__ 
-    ? 'http://192.168.1.3:5000/api' // Development
+    ? 'http://192.168.1.9:5000/api' // Development
     : 'https://api.khetiwala.com/api', // Production
   
   // API Endpoints
@@ -99,7 +99,7 @@ export const API_CONFIG = {
   // WebSocket Configuration
   WEBSOCKET: {
     URL: __DEV__ 
-      ? 'ws://192.168.1.3:5000' 
+      ? 'ws://192.168.1.9:5000' 
       : 'wss://api.khetiwala.com',
     RECONNECT_INTERVAL: 5000, // 5 seconds
     MAX_RECONNECT_ATTEMPTS: 5,
