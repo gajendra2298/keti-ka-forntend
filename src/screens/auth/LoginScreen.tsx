@@ -20,6 +20,7 @@ import { useAppDispatch, useAppSelector } from '../../store';
 import { login, clearError } from '../../store/slices/auth.slice';
 import { AuthStackParamList } from '../../types/navigation';
 import { LoginDto } from '../../types/api';
+import { NavigationHelpers } from '../../navigation/NavigationService';
 
 type LoginScreenNavigationProp = StackNavigationProp<AuthStackParamList, 'Login'>;
 
@@ -43,7 +44,8 @@ export default function LoginScreen() {
   // Navigate to app when authenticated
   useEffect(() => {
     if (isAuthenticated) {
-      // Navigation will be handled by App.tsx
+      // Navigate to the main app after successful authentication
+      NavigationHelpers.resetToApp();
     }
   }, [isAuthenticated]);
 

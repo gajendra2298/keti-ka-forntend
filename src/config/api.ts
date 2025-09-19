@@ -6,7 +6,7 @@
 export const API_CONFIG = {
   // Base URL for the API
   BASE_URL: __DEV__ 
-    ? 'http://192.168.1.9:5000/api' // Development
+    ? 'http://72.60.99.223:5000/api' // Development
     : 'https://api.khetiwala.com/api', // Production
   
   // API Endpoints
